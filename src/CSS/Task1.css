@@ -1,0 +1,11 @@
+.Container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Card{
+    display: flex;
+    height: fit-content;
+    width: fit-content;
+}
